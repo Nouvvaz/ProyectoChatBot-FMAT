@@ -4,7 +4,7 @@
 [![Documentation](https://img.shields.io/badge/Docs-Requirements%20Specification-blue.svg)](docs/requirements.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-An institutional conversational agent designed to centralize and automate student inquiries, administrative workflows, and academic procedures for the Faculty of Mathematics (FMAT) at the Autonomous University of Yucatan (UADY).
+An institutional conversational agent designed to centralize and automate student inquiries, administrative workflows, and academic procedures for the Faculty of Mathematics (FMAT) at the Autonomous University of Yucatan (UADY)
 
 ---
 
